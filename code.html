@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BordaXpress - Uniformes y Bordados Industriales</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Work+Sans:wght@600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f7fafd",
+                        "tertiary": "#0e0300",
+                        "tertiary-container": "#341600",
+                        "surface-container-low": "#f1f4f7",
+                        "surface-container-highest": "#e0e3e6",
+                        "secondary-fixed": "#ffdcc3",
+                        "on-surface": "#181c1e",
+                        "surface-dim": "#d7dadd",
+                        "on-tertiary-container": "#ce6c0a",
+                        "primary-fixed": "#d4e3ff",
+                        "surface": "#f7fafd",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#6f88ad",
+                        "on-secondary-fixed": "#2f1500",
+                        "on-surface-variant": "#43474e",
+                        "secondary-fixed-dim": "#ffb77d",
+                        "tertiary-fixed": "#ffdcc5",
+                        "background": "#f7fafd",
+                        "on-secondary-fixed-variant": "#6e3900",
+                        "surface-tint": "#476083",
+                        "secondary-container": "#fd8b00",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#afc8f0",
+                        "inverse-on-surface": "#eef1f4",
+                        "secondary": "#904d00",
+                        "on-primary-fixed": "#001c3a",
+                        "on-primary-fixed-variant": "#2f486a",
+                        "on-tertiary-fixed-variant": "#713700",
+                        "on-tertiary-fixed": "#301400",
+                        "on-background": "#181c1e",
+                        "primary-container": "#001f3f",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#000613",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "outline": "#74777f",
+                        "inverse-surface": "#2d3133",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e0e3e6",
+                        "surface-container-high": "#e5e8eb",
+                        "on-secondary-container": "#603100",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#afc8f0",
+                        "tertiary-fixed-dim": "#ffb783",
+                        "outline-variant": "#c4c6cf",
+                        "surface-container": "#ebeef1"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Inter"],
+                        "button": ["Inter"],
+                        "h2": ["Work Sans"],
+                        "h3": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "h1": ["Work Sans"],
+                        "label-sm": ["Inter"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "button": ["16px", { "lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "h2": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h3": ["24px", { "lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    },
+                    spacing: {
+                        "base": "8px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "container-max": "1280px"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-family: 'Material Symbols Outlined';
+        }
+
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse-gold {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(253, 139, 0, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 0 0 12px rgba(253, 139, 0, 0);
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+        @keyframes countUp {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .hero-animate {
+            animation: fadeInUp 0.8s ease both;
+        }
+
+        .hero-animate-1 {
+            animation-delay: 0.1s;
+        }
+
+        .hero-animate-2 {
+            animation-delay: 0.25s;
+        }
+
+        .hero-animate-3 {
+            animation-delay: 0.4s;
+        }
+
+        .hero-animate-4 {
+            animation-delay: 0.55s;
+        }
+
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-in-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Nav scroll effect */
+        .nav-scrolled {
+            box-shadow: 0 4px 30px rgba(0, 6, 19, 0.4);
+        }
+
+        /* Hover card effect */
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 60px rgba(253, 139, 0, 0.15);
+            border-color: #fd8b00;
+        }
+
+        .service-card:hover .service-icon {
+            color: #fd8b00;
+            transform: scale(1.1);
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        /* Gallery items */
+        .gallery-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 40px rgba(0, 6, 19, 0.3);
+            z-index: 10;
+        }
+
+        .gallery-item img {
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Process step */
+        .process-step {
+            position: relative;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #fd8b00, #ff6b00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Testimonial */
+        .testimonial-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 50px rgba(0, 6, 19, 0.12);
+        }
+
+        /* Gold shimmer button */
+        .btn-gold {
+            background: linear-gradient(90deg, #fd8b00 0%, #ff6b00 50%, #fd8b00 100%);
+            background-size: 200% auto;
+            transition: background-position 0.4s ease, transform 0.15s ease, box-shadow 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            background-position: right center;
+            box-shadow: 0 8px 25px rgba(253, 139, 0, 0.45);
+            transform: translateY(-2px);
+        }
+
+        .btn-gold:active {
+            transform: scale(0.97);
+        }
+
+        /* Section divider */
+        .diagonal-divider {
+            clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+        }
+
+        /* Input focus styles */
+        .form-input:focus {
+            outline: none;
+            border-color: #fd8b00;
+            box-shadow: 0 0 0 3px rgba(253, 139, 0, 0.15);
+        }
+
+        /* Mobile menu */
+        #mobile-menu {
+            transition: max-height 0.3s ease, opacity 0.3s ease;
+        }
+
+        #mobile-menu.hidden {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+
+        /* Floating WhatsApp button */
+        .fab-whatsapp {
+            animation: float 3s ease-in-out infinite, pulse-gold 2.5s ease-in-out infinite;
+        }
+
+        /* Logo ticker */
+        @keyframes ticker {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .ticker-track {
+            animation: ticker 20s linear infinite;
+            display: flex;
+            width: max-content;
+        }
+
+        .ticker-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Stats counter animation */
+        .stat-item {
+            animation: countUp 0.6s ease both;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+    <!-- ===== TOP NAV ===== -->
+    <nav id="navbar"
+        class="bg-primary-container text-on-primary font-body-md text-body-md border-b border-secondary-container/30 top-0 sticky z-50 transition-shadow duration-300">
+        <div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3">
+                <div
+                    class="h-10 w-10 rounded-full bg-secondary-container flex items-center justify-center text-white font-bold text-lg">
+                    BX</div>
+                <span class="font-['Work_Sans'] text-xl font-bold text-on-primary tracking-tight">BordaXpress</span>
+            </a>
+
+            <!-- Desktop nav -->
+            <div class="hidden md:flex items-center gap-6">
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors text-sm font-medium"
+                    href="#servicios">Servicios</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors text-sm font-medium"
+                    href="#galeria">Galería</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors text-sm font-medium"
+                    href="#como-funciona">¿Cómo funciona?</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors text-sm font-medium"
+                    href="#clientes">Clientes</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors text-sm font-medium"
+                    href="#contacto">Contacto</a>
+            </div>
+
+            <!-- CTA area -->
+            <div class="flex items-center gap-4">
+                <div class="hidden lg:flex items-center gap-2 text-on-primary/70 text-sm">
+                    <span class="material-symbols-outlined text-lg">call</span>
+                    <span class="font-semibold">800-BORDADOS</span>
+                </div>
+                <button onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})"
+                    class="btn-gold text-white font-semibold text-sm px-5 py-2.5 rounded-lg">
+                    Cotiza ahora
+                </button>
+                <!-- Mobile hamburger -->
+                <button id="menu-toggle" class="md:hidden text-on-primary" aria-label="Menú">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-primary-container border-t border-secondary-container/20 px-6 py-4">
+            <div class="flex flex-col gap-4">
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#servicios"
+                    onclick="closeMobileMenu()">Servicios</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#galeria"
+                    onclick="closeMobileMenu()">Galería</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#como-funciona"
+                    onclick="closeMobileMenu()">¿Cómo funciona?</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#clientes"
+                    onclick="closeMobileMenu()">Clientes</a>
+                <a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#contacto"
+                    onclick="closeMobileMenu()">Contacto</a>
+                <div
+                    class="flex items-center gap-2 text-on-primary/70 text-sm pt-2 border-t border-secondary-container/20">
+                    <span class="material-symbols-outlined text-lg">call</span>
+                    <span>800-BORDADOS</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header class="relative bg-primary-container py-24 md:py-32 text-on-primary overflow-hidden">
+        <!-- Background image -->
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-cover bg-center opacity-20"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpPEbIj__eya2ko8xHuiFgfnrXhYOmnAVcJ3PPPobB8FezAFDAKdWcb7o3lE619OY_LHsdX6XRP557_2ZZcQIsDBiMwO6QWe95LIk_0OfMVf5Ie8hL0NloH3B6mA8sKFFiMZzstfkviqKcuo3ODZ_uQzXtY_8CAjb19Ht-u0xUzZEnDaJUoasZpcFit0sy7yYaxCBXAO_uR4P8_oiKYA-S-4lh0AlepMgFzJIxTS87hz1JEaDgIozQXUil-USF3Fx7dBlRsSLzEJs');">
+            </div>
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary-container/90 to-primary-container/60">
+            </div>
+            <!-- Decorative gold accent -->
+            <div
+                class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-secondary-container via-secondary-container to-transparent opacity-60">
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-[1280px] mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <!-- Left content -->
+            <div class="flex flex-col gap-8">
+                <div class="hero-animate hero-animate-1">
+                    <span
+                        class="inline-flex items-center gap-2 bg-secondary-container/20 text-secondary-container border border-secondary-container/40 rounded-full px-4 py-1.5 text-sm font-semibold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined fill text-base">verified</span>
+                        Bordado computarizado de precisión
+                    </span>
+                </div>
+                <h1
+                    class="hero-animate hero-animate-2 font-['Work_Sans'] text-4xl md:text-5xl lg:text-6xl font-extrabold text-on-primary leading-tight tracking-tight">
+                    Uniformes y bordados que dan <span class="text-secondary-container">imagen</span> a tu empresa
+                </h1>
+                <p class="hero-animate hero-animate-3 text-on-primary/75 text-lg max-w-lg leading-relaxed">
+                    Alta precisión con entregas express. Elevamos la presentación de tu equipo con estándares
+                    industriales y tiempos de entrega incomparables.
+                </p>
+                <div class="hero-animate hero-animate-4 flex flex-wrap gap-4">
+                    <button onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})"
+                        class="btn-gold text-white font-bold text-base px-7 py-3.5 rounded-lg flex items-center gap-2 shadow-lg">
+                        <span class="material-symbols-outlined text-xl">request_quote</span>
+                        Solicitar cotización gratis
+                    </button>
+                    <button onclick="document.getElementById('galeria').scrollIntoView({behavior:'smooth'})"
+                        class="border-2 border-on-primary/50 text-on-primary font-semibold text-base px-7 py-3.5 rounded-lg hover:bg-on-primary/10 transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-xl">photo_library</span>
+                        Ver galería
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: floating stats cards -->
+            <div class="hidden md:grid grid-cols-2 gap-4 hero-animate hero-animate-3">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 flex flex-col gap-2">
+                    <span class="material-symbols-outlined fill text-secondary-container text-3xl">military_tech</span>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-on-primary">10+</div>
+                    <div class="text-on-primary/70 text-sm">Años de experiencia</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 flex flex-col gap-2">
+                    <span class="material-symbols-outlined fill text-secondary-container text-3xl">groups</span>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-on-primary">5,000+</div>
+                    <div class="text-on-primary/70 text-sm">Clientes satisfechos</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 flex flex-col gap-2">
+                    <span class="material-symbols-outlined fill text-secondary-container text-3xl">local_shipping</span>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-on-primary">24-72h</div>
+                    <div class="text-on-primary/70 text-sm">Tiempo de entrega</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 flex flex-col gap-2">
+                    <span class="material-symbols-outlined fill text-secondary-container text-3xl">storefront</span>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-on-primary">3</div>
+                    <div class="text-on-primary/70 text-sm">Sucursales activas</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust bar mobile -->
+        <div
+            class="relative z-10 w-full bg-primary/40 backdrop-blur-sm border-t border-secondary-container/20 mt-16 md:hidden">
+            <div class="max-w-[1280px] mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+                <div class="flex items-center gap-2 text-secondary-fixed">
+                    <span class="material-symbols-outlined fill">military_tech</span>
+                    <span class="text-xs font-bold uppercase tracking-wider">10+ años</span>
+                </div>
+                <div class="flex items-center gap-2 text-secondary-fixed">
+                    <span class="material-symbols-outlined fill">groups</span>
+                    <span class="text-xs font-bold uppercase tracking-wider">+5,000 clientes</span>
+                </div>
+                <div class="flex items-center gap-2 text-secondary-fixed">
+                    <span class="material-symbols-outlined fill">local_shipping</span>
+                    <span class="text-xs font-bold uppercase tracking-wider">24-72 hrs</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section id="servicios" class="py-24 bg-background">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <!-- Section header -->
+            <div class="fade-in-section text-center mb-16">
+                <span class="text-secondary-container font-bold text-sm uppercase tracking-widest">Nuestros
+                    Servicios</span>
+                <h2 class="font-['Work_Sans'] text-3xl md:text-4xl font-bold text-primary-container mt-3 mb-4">
+                    Todo lo que tu empresa necesita
+                </h2>
+                <p class="text-on-surface-variant text-lg max-w-2xl mx-auto">
+                    Soluciones completas de imagen corporativa, desde el bordado hasta la entrega en tu puerta.
+                </p>
+            </div>
+
+            <!-- Cards grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Service 1 -->
+                <div
+                    class="service-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4 cursor-default">
+                    <div
+                        class="service-icon w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center transition-all">
+                        <span
+                            class="material-symbols-outlined fill text-primary-container text-3xl">local_laundry_service</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-2">Bordado
+                            Computarizado</h3>
+                        <p class="text-on-surface-variant text-base leading-relaxed">Logos y diseños con hasta 500,000
+                            puntadas de precisión. Compatible con cualquier tipo de tela, desde polos hasta gabardina
+                            gruesa.</p>
+                    </div>
+                    <ul class="flex flex-col gap-1.5 mt-auto pt-4 border-t border-surface-container-high">
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Alta
+                            definición de detalle</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Colores
+                            duraderos certificados</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Mínimo
+                            12 piezas</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="service-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4 cursor-default">
+                    <div
+                        class="service-icon w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center transition-all">
+                        <span class="material-symbols-outlined fill text-primary-container text-3xl">checkroom</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-2">Uniformes
+                            Corporativos</h3>
+                        <p class="text-on-surface-variant text-base leading-relaxed">Diseño y confección de uniformes a
+                            medida para restaurantes, hoteles, clínicas, constructoras y más. Tallas XS–XXXL
+                            disponibles.</p>
+                    </div>
+                    <ul class="flex flex-col gap-1.5 mt-auto pt-4 border-t border-surface-container-high">
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Telas
+                            premium nacionales</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Personalización
+                            completa</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Muestras
+                            sin costo</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="service-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4 cursor-default">
+                    <div
+                        class="service-icon w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center transition-all">
+                        <span class="material-symbols-outlined fill text-primary-container text-3xl">print</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-2">Serigrafía y
+                            Sublimación</h3>
+                        <p class="text-on-surface-variant text-base leading-relaxed">Para pedidos de mayor volumen o
+                            diseños con degradado de colores. Ideal para playeras, gorras, mochilas y artículos
+                            promocionales.</p>
+                    </div>
+                    <ul class="flex flex-col gap-1.5 mt-auto pt-4 border-t border-surface-container-high">
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Colores
+                            fotoreales</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Sin
+                            límite de colores</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Lote
+                            desde 50 piezas</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div
+                    class="service-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4 cursor-default">
+                    <div
+                        class="service-icon w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center transition-all">
+                        <span class="material-symbols-outlined fill text-primary-container text-3xl">hard_hat</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-2">Ropa Industrial y
+                            de Seguridad</h3>
+                        <p class="text-on-surface-variant text-base leading-relaxed">Overoles, chalecos reflectivos,
+                            ropa ignífuga y de alta visibilidad con tu logo bordado. Cumplimos normas NOM vigentes.</p>
+                    </div>
+                    <ul class="flex flex-col gap-1.5 mt-auto pt-4 border-t border-surface-container-high">
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Certificación
+                            NOM-017</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Alta
+                            resistencia y durabilidad</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Entregas
+                            a granel</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div
+                    class="service-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4 cursor-default">
+                    <div
+                        class="service-icon w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center transition-all">
+                        <span class="material-symbols-outlined fill text-primary-container text-3xl">badge</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-2">Patches y Parches
+                            Bordados</h3>
+                        <p class="text-on-surface-variant text-base leading-relaxed">Parches de alta definición con
+                            respaldo termoadhesivo o velcro. Para uniformes, mochilas, chamarras y artículos de
+                            colección.</p>
+                    </div>
+                    <ul class="flex flex-col gap-1.5 mt-auto pt-4 border-t border-surface-container-high">
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Forma
+                            personalizada</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Diferentes
+                            acabados</li>
+                        <li class="flex items-center gap-2 text-sm text-on-surface-variant"><span
+                                class="material-symbols-outlined fill text-secondary-container text-base">check_circle</span>Desde
+                            100 piezas</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6: CTA card -->
+                <div
+                    class="fade-in-section bg-gradient-to-br from-primary-container to-primary rounded-2xl p-7 flex flex-col gap-4 cursor-default relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-40 h-40 bg-secondary-container/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                    </div>
+                    <div class="w-14 h-14 rounded-xl bg-secondary-container/20 flex items-center justify-center">
+                        <span
+                            class="material-symbols-outlined fill text-secondary-container text-3xl">support_agent</span>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-xl font-bold text-white mb-2">¿Necesitas algo especial?</h3>
+                        <p class="text-white/70 text-base leading-relaxed">Contamos con un equipo de asesores listos
+                            para diseñar la solución perfecta para tu empresa, sin importar el volumen.</p>
+                    </div>
+                    <button onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})"
+                        class="mt-auto btn-gold text-white font-bold px-6 py-3 rounded-lg text-sm flex items-center gap-2 w-fit">
+                        <span class="material-symbols-outlined text-base">chat</span>
+                        Habla con un asesor
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALERÍA ===== -->
+    <section id="galeria" class="py-24 bg-surface-container-low">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <div class="fade-in-section text-center mb-16">
+                <span class="text-secondary-container font-bold text-sm uppercase tracking-widest">Portafolio</span>
+                <h2 class="font-['Work_Sans'] text-3xl md:text-4xl font-bold text-primary-container mt-3 mb-4">
+                    Nuestra galería de trabajos
+                </h2>
+                <p class="text-on-surface-variant text-lg max-w-2xl mx-auto">
+                    Cada proyecto es un reflejo de la imagen profesional de nuestros clientes. Calidad que se ve y se
+                    siente.
+                </p>
+            </div>
+
+            <!-- Filter tabs -->
+            <div class="fade-in-section flex flex-wrap gap-2 justify-center mb-10" id="gallery-filters">
+                <button
+                    class="gallery-filter active bg-primary-container text-white px-5 py-2 rounded-full text-sm font-semibold transition-all"
+                    data-filter="all">Todos</button>
+                <button
+                    class="gallery-filter bg-white text-on-surface-variant border border-outline-variant hover:border-secondary-container px-5 py-2 rounded-full text-sm font-semibold transition-all"
+                    data-filter="bordado">Bordados</button>
+                <button
+                    class="gallery-filter bg-white text-on-surface-variant border border-outline-variant hover:border-secondary-container px-5 py-2 rounded-full text-sm font-semibold transition-all"
+                    data-filter="uniforme">Uniformes</button>
+                <button
+                    class="gallery-filter bg-white text-on-surface-variant border border-outline-variant hover:border-secondary-container px-5 py-2 rounded-full text-sm font-semibold transition-all"
+                    data-filter="industrial">Industrial</button>
+                <button
+                    class="gallery-filter bg-white text-on-surface-variant border border-outline-variant hover:border-secondary-container px-5 py-2 rounded-full text-sm font-semibold transition-all"
+                    data-filter="promo">Promocional</button>
+            </div>
+
+            <!-- Gallery grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="gallery-grid">
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer group bg-surface-container-high"
+                    data-category="bordado" style="aspect-ratio:1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-br from-primary-container/20 to-primary-container/50 flex flex-col items-center justify-center gap-3 p-4">
+                        <span
+                            class="material-symbols-outlined fill text-primary-container text-5xl">local_laundry_service</span>
+                        <span class="text-primary-container font-semibold text-sm text-center">Logo corporativo en
+                            polo</span>
+                        <span class="text-xs text-on-surface-variant">Bordado computarizado</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer col-span-2 bg-surface-container-high"
+                    data-category="uniforme" style="aspect-ratio:2/1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-br from-primary-container to-primary flex flex-col items-center justify-center gap-3 p-6">
+                        <span class="material-symbols-outlined fill text-secondary-container text-6xl">checkroom</span>
+                        <span class="text-white font-bold text-base text-center">Uniformes ejecutivos completos</span>
+                        <span class="text-white/70 text-sm">Colección 2024 · Restaurante chain</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer bg-surface-container-high"
+                    data-category="promo" style="aspect-ratio:1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-br from-secondary/20 to-secondary-container/30 flex flex-col items-center justify-center gap-3 p-4">
+                        <span class="material-symbols-outlined fill text-secondary text-5xl">sports_esports</span>
+                        <span class="text-primary-container font-semibold text-sm text-center">Gorras y
+                            accesorios</span>
+                        <span class="text-xs text-on-surface-variant">Sublimación + bordado</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer row-span-2 bg-surface-container-high"
+                    data-category="industrial" style="grid-row: span 2; aspect-ratio:1/2;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-b from-primary-container/30 to-primary-container flex flex-col items-center justify-center gap-3 p-6">
+                        <span
+                            class="material-symbols-outlined fill text-secondary-container text-6xl">construction</span>
+                        <span class="text-white font-bold text-base text-center">Ropa industrial certificada</span>
+                        <span class="text-white/70 text-sm">NOM-017 · Alta visibilidad</span>
+                        <div class="flex gap-2 flex-wrap justify-center mt-2">
+                            <span
+                                class="bg-secondary-container/30 text-white text-xs px-2 py-1 rounded-full">Overoles</span>
+                            <span
+                                class="bg-secondary-container/30 text-white text-xs px-2 py-1 rounded-full">Chalecos</span>
+                            <span
+                                class="bg-secondary-container/30 text-white text-xs px-2 py-1 rounded-full">Cascos</span>
+                        </div>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer bg-surface-container-high"
+                    data-category="bordado" style="aspect-ratio:1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-br from-primary-fixed/30 to-primary-fixed flex flex-col items-center justify-center gap-3 p-4">
+                        <span class="material-symbols-outlined fill text-primary-container text-5xl">badge</span>
+                        <span class="text-primary-container font-semibold text-sm text-center">Parches y patches</span>
+                        <span class="text-xs text-on-surface-variant">Termoadhesivo · Velcro</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer bg-surface-container-high"
+                    data-category="uniforme" style="aspect-ratio:1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-br from-tertiary-container/40 to-tertiary flex flex-col items-center justify-center gap-3 p-4">
+                        <span
+                            class="material-symbols-outlined fill text-secondary-container text-5xl">medical_services</span>
+                        <span class="text-white font-semibold text-sm text-center">Uniformes clínicos</span>
+                        <span class="text-xs text-white/70">Scrubs · Filipinas</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-section rounded-xl relative cursor-pointer col-span-2 bg-surface-container-high"
+                    data-category="promo" style="aspect-ratio:2/1;">
+                    <div
+                        class="w-full h-full rounded-xl bg-gradient-to-r from-secondary/20 to-secondary-container/40 flex flex-col items-center justify-center gap-3 p-6">
+                        <span class="material-symbols-outlined fill text-secondary text-6xl">redeem</span>
+                        <span class="text-primary-container font-bold text-base text-center">Artículos
+                            promocionales</span>
+                        <span class="text-on-surface-variant text-sm">Bolsas · Mochilas · Artículos de escritorio</span>
+                    </div>
+                    <div
+                        class="gallery-overlay absolute inset-0 bg-secondary-container/90 rounded-xl flex flex-col items-center justify-center gap-2">
+                        <span class="material-symbols-outlined fill text-white text-4xl">zoom_in</span>
+                        <span class="text-white font-bold text-sm">Ver detalle</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="fade-in-section text-center mt-10">
+                <button onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})"
+                    class="btn-gold text-white font-bold px-8 py-3.5 rounded-lg inline-flex items-center gap-2 shadow-lg">
+                    <span class="material-symbols-outlined">request_quote</span>
+                    Solicita una muestra gratuita
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section id="como-funciona" class="py-24 bg-primary-container relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div
+            class="absolute top-0 left-0 w-96 h-96 bg-secondary-container/5 rounded-full -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-72 h-72 bg-secondary-container/5 rounded-full translate-x-1/2 translate-y-1/2">
+        </div>
+
+        <div class="relative z-10 max-w-[1280px] mx-auto px-6">
+            <div class="fade-in-section text-center mb-16">
+                <span class="text-secondary-container font-bold text-sm uppercase tracking-widest">Proceso</span>
+                <h2 class="font-['Work_Sans'] text-3xl md:text-4xl font-bold text-on-primary mt-3 mb-4">
+                    ¿Cómo funciona BordaXpress?
+                </h2>
+                <p class="text-on-primary/70 text-lg max-w-2xl mx-auto">
+                    De tu idea al producto terminado en 4 pasos simples. Rapidez, claridad y calidad garantizada.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <!-- Connector line desktop -->
+                <div class="hidden lg:block absolute top-12 left-[12.5%] right-[12.5%] h-0.5 bg-secondary-container/30"
+                    style="width:75%; left:12.5%;"></div>
+
+                <!-- Step 1 -->
+                <div class="process-step fade-in-section text-center flex flex-col items-center gap-4">
+                    <div class="relative">
+                        <div
+                            class="w-24 h-24 rounded-full bg-white/10 border-2 border-secondary-container flex items-center justify-center backdrop-blur-sm">
+                            <span class="material-symbols-outlined fill text-secondary-container text-4xl">chat</span>
+                        </div>
+                        <div
+                            class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-secondary-container text-white font-['Work_Sans'] font-bold text-sm flex items-center justify-center shadow-lg">
+                            1</div>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-lg font-bold text-on-primary mb-2">Contáctanos</h3>
+                        <p class="text-on-primary/65 text-sm leading-relaxed">Escríbenos por WhatsApp, correo o
+                            llámanos. Un asesor se pondrá en contacto contigo en menos de 1 hora.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-step fade-in-section text-center flex flex-col items-center gap-4">
+                    <div class="relative">
+                        <div
+                            class="w-24 h-24 rounded-full bg-white/10 border-2 border-secondary-container flex items-center justify-center backdrop-blur-sm">
+                            <span
+                                class="material-symbols-outlined fill text-secondary-container text-4xl">design_services</span>
+                        </div>
+                        <div
+                            class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-secondary-container text-white font-['Work_Sans'] font-bold text-sm flex items-center justify-center shadow-lg">
+                            2</div>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-lg font-bold text-on-primary mb-2">Diseño y aprobación</h3>
+                        <p class="text-on-primary/65 text-sm leading-relaxed">Te enviamos una muestra digital de tu
+                            diseño. Hacemos ajustes ilimitados hasta que estés 100% satisfecho.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-step fade-in-section text-center flex flex-col items-center gap-4">
+                    <div class="relative">
+                        <div
+                            class="w-24 h-24 rounded-full bg-white/10 border-2 border-secondary-container flex items-center justify-center backdrop-blur-sm">
+                            <span
+                                class="material-symbols-outlined fill text-secondary-container text-4xl">precision_manufacturing</span>
+                        </div>
+                        <div
+                            class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-secondary-container text-white font-['Work_Sans'] font-bold text-sm flex items-center justify-center shadow-lg">
+                            3</div>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-lg font-bold text-on-primary mb-2">Producción express</h3>
+                        <p class="text-on-primary/65 text-sm leading-relaxed">Nuestras máquinas de bordado computarizado
+                            trabajan con precisión industrial. Control de calidad en cada pieza.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-step fade-in-section text-center flex flex-col items-center gap-4">
+                    <div class="relative">
+                        <div
+                            class="w-24 h-24 rounded-full bg-white/10 border-2 border-secondary-container flex items-center justify-center backdrop-blur-sm">
+                            <span
+                                class="material-symbols-outlined fill text-secondary-container text-4xl">local_shipping</span>
+                        </div>
+                        <div
+                            class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-secondary-container text-white font-['Work_Sans'] font-bold text-sm flex items-center justify-center shadow-lg">
+                            4</div>
+                    </div>
+                    <div>
+                        <h3 class="font-['Work_Sans'] text-lg font-bold text-on-primary mb-2">Entrega en tu puerta</h3>
+                        <p class="text-on-primary/65 text-sm leading-relaxed">Envíos a toda la República. Recoge en
+                            sucursal o recibe en 24-72 horas con paquetería certificada y seguro.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA banner -->
+            <div
+                class="fade-in-section mt-16 bg-white/5 border border-secondary-container/30 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 backdrop-blur-sm">
+                <div>
+                    <h3 class="font-['Work_Sans'] text-xl font-bold text-on-primary mb-1">¿Listo para empezar?</h3>
+                    <p class="text-on-primary/65 text-base">Cotización en minutos, sin compromisos y 100% gratis.</p>
+                </div>
+                <button onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})"
+                    class="btn-gold text-white font-bold px-8 py-3.5 rounded-lg flex items-center gap-2 shadow-lg whitespace-nowrap">
+                    <span class="material-symbols-outlined">send</span>
+                    Iniciar mi pedido
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CLIENTES & TESTIMONIOS ===== -->
+    <section id="clientes" class="py-24 bg-background">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <div class="fade-in-section text-center mb-16">
+                <span class="text-secondary-container font-bold text-sm uppercase tracking-widest">Testimonios</span>
+                <h2 class="font-['Work_Sans'] text-3xl md:text-4xl font-bold text-primary-container mt-3 mb-4">
+                    Lo que dicen nuestros clientes
+                </h2>
+                <p class="text-on-surface-variant text-lg max-w-2xl mx-auto">
+                    Más de 5,000 empresas confían en BordaXpress para proyectar su imagen profesional.
+                </p>
+            </div>
+
+            <!-- Client logos ticker -->
+            <div
+                class="fade-in-section mb-16 overflow-hidden bg-surface-container-low border border-outline-variant rounded-2xl py-6">
+                <div class="ticker-track">
+                    <div class="flex items-center gap-12 px-6">
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">restaurant</span>Cadena Restaurantes
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">local_hospital</span>Hospital Regional
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">apartment</span>Constructora GANA
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">hotel</span>Hotel Grand Sonora</div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">school</span>Universidad del Norte
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">shopping_cart</span>Supermercados Plus
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">factory</span>Industrias Pacífico
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">directions_car</span>AutoGrupo Norte
+                        </div>
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="flex items-center gap-12 px-6">
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">restaurant</span>Cadena Restaurantes
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">local_hospital</span>Hospital Regional
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">apartment</span>Constructora GANA
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">hotel</span>Hotel Grand Sonora</div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">school</span>Universidad del Norte
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">shopping_cart</span>Supermercados Plus
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">factory</span>Industrias Pacífico
+                        </div>
+                        <div
+                            class="flex items-center gap-2 text-on-surface-variant/50 font-bold text-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined fill text-2xl">directions_car</span>AutoGrupo Norte
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div
+                    class="testimonial-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4">
+                    <div class="flex gap-1">
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                    </div>
+                    <p class="text-on-surface-variant text-base leading-relaxed italic">
+                        "Llevamos 3 años trabajando con BordaXpress para todos nuestros uniformes de sucursal. La
+                        calidad es consistente y los tiempos de entrega son increíblemente rápidos. El equipo de ventas
+                        siempre está disponible."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-surface-container-high mt-auto">
+                        <div
+                            class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-sm">
+                            MR</div>
+                        <div>
+                            <div class="font-semibold text-on-surface text-sm">María Rodríguez</div>
+                            <div class="text-on-surface-variant text-xs">Gerente de Operaciones · Cadena de Restaurantes
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="testimonial-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4">
+                    <div class="flex gap-1">
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                    </div>
+                    <p class="text-on-surface-variant text-base leading-relaxed italic">
+                        "Solicitamos 200 overoles con bordado para nuestra planta. Los recibimos en 48 horas
+                        perfectamente terminados. El asesor nos ayudó a cumplir con todas las normas NOM de seguridad.
+                        Excelente servicio."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-surface-container-high mt-auto">
+                        <div
+                            class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-sm">
+                            JL</div>
+                        <div>
+                            <div class="font-semibold text-on-surface text-sm">Jorge López</div>
+                            <div class="text-on-surface-variant text-xs">Director de Recursos Humanos · Industrias
+                                Pacífico</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="testimonial-card fade-in-section bg-white border border-surface-container-high rounded-2xl p-7 flex flex-col gap-4">
+                    <div class="flex gap-1">
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                        <span class="material-symbols-outlined fill text-secondary-container">star</span>
+                    </div>
+                    <p class="text-on-surface-variant text-base leading-relaxed italic">
+                        "Encargamos los uniformes de todo el staff del hotel. El nivel de detalle en el bordado de
+                        nuestro logo fue impresionante. Los huéspedes siempre preguntan dónde hacemos nuestros
+                        uniformes. ¡Los recomiendo ampliamente!"
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-surface-container-high mt-auto">
+                        <div
+                            class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-sm">
+                            AP</div>
+                        <div>
+                            <div class="font-semibold text-on-surface text-sm">Ana Paulina Castro</div>
+                            <div class="text-on-surface-variant text-xs">Directora General · Hotel Grand Sonora</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Stats strip -->
+            <div
+                class="fade-in-section mt-12 bg-primary-container rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-secondary-container">5,000+</div>
+                    <div class="text-on-primary/70 text-sm mt-1">Clientes activos</div>
+                </div>
+                <div>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-secondary-container">98%</div>
+                    <div class="text-on-primary/70 text-sm mt-1">Satisfacción</div>
+                </div>
+                <div>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-secondary-container">1.2M+</div>
+                    <div class="text-on-primary/70 text-sm mt-1">Piezas entregadas</div>
+                </div>
+                <div>
+                    <div class="font-['Work_Sans'] text-3xl font-bold text-secondary-container">10+</div>
+                    <div class="text-on-primary/70 text-sm mt-1">Años de experiencia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="py-24 bg-surface-container-low">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <div class="fade-in-section text-center mb-16">
+                <span class="text-secondary-container font-bold text-sm uppercase tracking-widest">Contacto</span>
+                <h2 class="font-['Work_Sans'] text-3xl md:text-4xl font-bold text-primary-container mt-3 mb-4">
+                    Solicita tu cotización gratis
+                </h2>
+                <p class="text-on-surface-variant text-lg max-w-2xl mx-auto">
+                    Sin compromisos. Te respondemos en menos de 1 hora en horario hábil.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8 items-start">
+
+                <!-- Contact info sidebar -->
+                <div class="lg:col-span-2 flex flex-col gap-5">
+
+                    <div class="fade-in-section bg-primary-container rounded-2xl p-7 text-on-primary">
+                        <h3 class="font-['Work_Sans'] text-xl font-bold mb-6">Encuéntranos</h3>
+                        <div class="flex flex-col gap-5">
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined fill text-secondary-container">call</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-sm mb-0.5">Teléfono / WhatsApp</div>
+                                    <div class="text-on-primary/70 text-sm">800-BORDADOS</div>
+                                    <div class="text-on-primary/70 text-sm">+52 (644) 123-4567</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined fill text-secondary-container">mail</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-sm mb-0.5">Correo electrónico</div>
+                                    <div class="text-on-primary/70 text-sm">ventas@bordaxpress.mx</div>
+                                    <div class="text-on-primary/70 text-sm">soporte@bordaxpress.mx</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center flex-shrink-0">
+                                    <span
+                                        class="material-symbols-outlined fill text-secondary-container">location_on</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-sm mb-0.5">Sucursales</div>
+                                    <div class="text-on-primary/70 text-sm">Ciudad Obregón · Hermosillo</div>
+                                    <div class="text-on-primary/70 text-sm">Navojoa, Sonora</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center flex-shrink-0">
+                                    <span
+                                        class="material-symbols-outlined fill text-secondary-container">schedule</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-sm mb-0.5">Horario de atención</div>
+                                    <div class="text-on-primary/70 text-sm">Lunes–Viernes: 8am–7pm</div>
+                                    <div class="text-on-primary/70 text-sm">Sábado: 9am–2pm</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social links -->
+                    <div class="fade-in-section bg-white border border-outline-variant rounded-2xl p-6">
+                        <h4 class="font-semibold text-on-surface text-sm mb-4">Síguenos en redes</h4>
+                        <div class="flex gap-3">
+                            <a href="#"
+                                class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center hover:bg-secondary-container/20 transition-colors"
+                                aria-label="Facebook">
+                                <span class="material-symbols-outlined text-primary-container text-lg">groups</span>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center hover:bg-secondary-container/20 transition-colors"
+                                aria-label="Instagram">
+                                <span
+                                    class="material-symbols-outlined text-primary-container text-lg">photo_camera</span>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center hover:bg-secondary-container/20 transition-colors"
+                                aria-label="WhatsApp">
+                                <span class="material-symbols-outlined text-primary-container text-lg">forum</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Contact form -->
+                <div class="lg:col-span-3 fade-in-section bg-white border border-outline-variant rounded-2xl p-8">
+                    <h3 class="font-['Work_Sans'] text-xl font-bold text-primary-container mb-6">Cuéntanos sobre tu
+                        proyecto</h3>
+
+                    <div id="form-success"
+                        class="hidden bg-green-50 border border-green-200 rounded-xl p-5 text-center mb-6">
+                        <span
+                            class="material-symbols-outlined fill text-green-500 text-4xl block mb-2">check_circle</span>
+                        <h4 class="font-bold text-green-800 mb-1">¡Solicitud enviada!</h4>
+                        <p class="text-green-700 text-sm">Un asesor te contactará en menos de 1 hora.</p>
+                    </div>
+
+                    <div class="flex flex-col gap-5" id="contact-form">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Nombre completo *</label>
+                                <input type="text" placeholder="Ej. Juan García"
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background" />
+                            </div>
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Empresa *</label>
+                                <input type="text" placeholder="Nombre de tu empresa"
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background" />
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Teléfono / WhatsApp *</label>
+                                <input type="tel" placeholder="+52 (000) 000-0000"
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background" />
+                            </div>
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Correo electrónico</label>
+                                <input type="email" placeholder="tu@empresa.mx"
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background" />
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-1.5">
+                            <label class="text-sm font-semibold text-on-surface">Tipo de servicio *</label>
+                            <select
+                                class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background">
+                                <option value="">Selecciona un servicio...</option>
+                                <option>Bordado computarizado</option>
+                                <option>Uniformes corporativos</option>
+                                <option>Serigrafía / Sublimación</option>
+                                <option>Ropa industrial y seguridad</option>
+                                <option>Parches y patches</option>
+                                <option>Otro / Varios</option>
+                            </select>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Cantidad estimada</label>
+                                <select
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background">
+                                    <option value="">Selecciona rango...</option>
+                                    <option>12–50 piezas</option>
+                                    <option>51–200 piezas</option>
+                                    <option>201–500 piezas</option>
+                                    <option>500+ piezas</option>
+                                    <option>No sé todavía</option>
+                                </select>
+                            </div>
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-sm font-semibold text-on-surface">Tiempo de entrega requerido</label>
+                                <select
+                                    class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background">
+                                    <option value="">Selecciona...</option>
+                                    <option>Urgente (24-48 hrs)</option>
+                                    <option>Express (3-5 días)</option>
+                                    <option>Normal (1-2 semanas)</option>
+                                    <option>Flexible</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-1.5">
+                            <label class="text-sm font-semibold text-on-surface">Descripción de tu proyecto</label>
+                            <textarea rows="4"
+                                placeholder="Cuéntanos los detalles: tipo de prenda, colores, si ya tienes diseño, etc."
+                                class="form-input border border-outline-variant rounded-lg px-4 py-2.5 text-on-surface text-sm bg-background resize-none"></textarea>
+                        </div>
+                        <button onclick="submitForm()"
+                            class="btn-gold text-white font-bold text-base px-8 py-3.5 rounded-lg flex items-center justify-center gap-2 shadow-lg w-full">
+                            <span class="material-symbols-outlined">send</span>
+                            Enviar solicitud de cotización
+                        </button>
+                        <p class="text-xs text-on-surface-variant text-center">Al enviar aceptas nuestro <a href="#"
+                                class="text-secondary-container hover:underline">Aviso de Privacidad</a>. Sin spam,
+                            prometido.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-primary text-on-primary">
+        <div class="max-w-[1280px] mx-auto px-6 py-12 grid md:grid-cols-4 gap-8 border-b border-primary-container/30">
+            <!-- Brand -->
+            <div class="md:col-span-2 flex flex-col gap-4">
+                <div class="flex items-center gap-3">
+                    <div
+                        class="h-10 w-10 rounded-full bg-secondary-container flex items-center justify-center text-white font-bold">
+                        BX</div>
+                    <span class="font-['Work_Sans'] text-xl font-bold text-secondary-container">BordaXpress</span>
+                </div>
+                <p class="text-on-primary/60 text-sm leading-relaxed max-w-xs">
+                    Más de 10 años siendo el aliado de imagen corporativa de las empresas más importantes del noroeste
+                    de México.
+                </p>
+                <div class="flex items-center gap-2 text-sm text-on-primary/70">
+                    <span class="material-symbols-outlined fill text-secondary-container text-base">call</span>
+                    <span>800-BORDADOS</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-on-primary/70">
+                    <span class="material-symbols-outlined fill text-secondary-container text-base">mail</span>
+                    <span>ventas@bordaxpress.mx</span>
+                </div>
+            </div>
+
+            <!-- Links -->
+            <div class="flex flex-col gap-3">
+                <h4 class="font-semibold text-sm text-secondary-container uppercase tracking-wider mb-1">Servicios</h4>
+                <a href="#servicios"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Bordado
+                    computarizado</a>
+                <a href="#servicios"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Uniformes
+                    corporativos</a>
+                <a href="#servicios"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Serigrafía</a>
+                <a href="#servicios"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Ropa
+                    industrial</a>
+                <a href="#servicios"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Parches
+                    bordados</a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <h4 class="font-semibold text-sm text-secondary-container uppercase tracking-wider mb-1">Empresa</h4>
+                <a href="#galeria"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Galería</a>
+                <a href="#clientes"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Testimonios</a>
+                <a href="#como-funciona"
+                    class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Cómo
+                    funciona</a>
+                <a href="#" class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Aviso de
+                    privacidad</a>
+                <a href="#" class="text-on-primary/60 hover:text-secondary-container text-sm transition-colors">Términos
+                    y condiciones</a>
+            </div>
+        </div>
+
+        <div class="max-w-[1280px] mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-3">
+            <p class="text-on-primary/40 text-xs">© 2024 BordaXpress Industrial. Calidad y precisión en cada puntada.
+            </p>
+            <p class="text-on-primary/40 text-xs">Hecho en Sonora, México 🇲🇽</p>
+        </div>
+    </footer>
+
+    <!-- ===== FAB WhatsApp ===== -->
+    <a href="https://wa.me/526441234567?text=Hola!%20Me%20interesa%20cotizar%20uniformes%20con%20bordado."
+        target="_blank" aria-label="Contactar por WhatsApp"
+        class="fab-whatsapp fixed bottom-8 right-8 bg-[#25D366] text-white rounded-full shadow-xl z-50 flex items-center justify-center h-14 w-14 hover:scale-110 transition-transform">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="28" height="28">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <script>
+        // ===== MOBILE MENU =====
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let menuOpen = false;
+        menuToggle.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            if (menuOpen) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('open');
+            } else {
+                mobileMenu.classList.remove('open');
+                mobileMenu.classList.add('hidden');
+            }
+        });
+        function closeMobileMenu() {
+            menuOpen = false;
+            mobileMenu.classList.remove('open');
+            mobileMenu.classList.add('hidden');
+        }
+
+        // ===== NAV SCROLL EFFECT =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // ===== FADE IN ON SCROLL =====
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, 80 * (Array.from(entry.target.parentElement?.children || []).indexOf(entry.target)));
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.fade-in-section').forEach(el => observer.observe(el));
+
+        // ===== GALLERY FILTER =====
+        document.querySelectorAll('.gallery-filter').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.gallery-filter').forEach(b => {
+                    b.classList.remove('active', 'bg-primary-container', 'text-white');
+                    b.classList.add('bg-white', 'text-on-surface-variant', 'border', 'border-outline-variant');
+                });
+                btn.classList.add('active', 'bg-primary-container', 'text-white');
+                btn.classList.remove('bg-white', 'text-on-surface-variant');
+
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('#gallery-grid > div').forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // ===== FORM SUBMIT =====
+        function submitForm() {
+            const form = document.getElementById('contact-form');
+            const success = document.getElementById('form-success');
+            form.style.opacity = '0.5';
+            form.style.pointerEvents = 'none';
+            setTimeout(() => {
+                form.classList.add('hidden');
+                success.classList.remove('hidden');
+            }, 800);
+        }
+    </script>
+</body>
+
+</html>
